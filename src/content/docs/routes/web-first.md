@@ -8,7 +8,7 @@ description: 開発環境とGit、HTML・CSS・JavaScriptの基礎から、静�
 1. V0-C01 ソフトウェア開発の全体像（要約版） — 執筆予定
 2. V4-C01 開発環境とコマンドラインの基礎 — 執筆予定
 3. V4-C02 Gitとチーム開発 — 執筆予定
-4. V2-C01 ブラウザの動作原理とHTMLの構造設計 — 執筆予定
+4. [V2-C01 ブラウザの動作原理とHTMLの構造設計](/study-code/learn/vol02/ch01-browser-rendering/) — **公開中**
 5. V2-C02 CSSの仕組みとレイアウト設計 — 執筆予定
 6. V2-C03 JavaScriptの言語仕様と実行モデル — 執筆予定
 7. V6-C06 実践題材1：基本Webサイト — 執筆予定

@@ -62,6 +62,10 @@ export default defineConfig({
               label: '第1巻 第1章：コンピュータの仕組み',
               slug: 'learn/vol01/ch01-computer-architecture',
             },
+            {
+              label: '第2巻 第1章：ブラウザの動作原理とHTMLの構造設計',
+              slug: 'learn/vol02/ch01-browser-rendering',
+            },
           ],
         },
         {

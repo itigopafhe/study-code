@@ -24,7 +24,7 @@ description: 全7巻・51章の計画と、公開済み・執筆予定の状況�
 
 ## 第2巻：HTML・CSS・JavaScript・TypeScript・フロントエンド開発（7章）
 
-- V2-C01 ブラウザの動作原理とHTMLの構造設計 — 執筆予定
+- [V2-C01 ブラウザの動作原理とHTMLの構造設計（DOM・セマンティクス・アクセシビリティ）](/study-code/learn/vol02/ch01-browser-rendering/) — **公開中**
 - V2-C02 CSSの仕組みとレイアウト設計 — 執筆予定
 - V2-C03 JavaScriptの言語仕様と実行モデル — 執筆予定
 - V2-C04 DOM操作・イベントモデル・ブラウザWeb API — 執筆予定

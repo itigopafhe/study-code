@@ -9,13 +9,13 @@
 ### ステータス定義
 - **未着手**：設計完了（`curriculum-and-roadmap.md` 確定済）。執筆・事前調査はこれから。
 - **調査中**：公式仕様書・最新動向（2026年12月以降の差分含む）の事前調査を実施中。
-- **執筆中**：`guidelines.md` の10項目フォーマットに基づき本文および図解を作成中。
+- **執筆中**：`guidelines.md` のステップ式フォーマットに基づき本文および図解を作成中。
 - **検証済**：執筆後品質チェックリスト（技術的正確性・コード・整合性・HTML/PDF表示）を通過。
 - **完了**：GitHub 原本へ反映・HTMLビルドおよび必要に応じたPDF出力・Drive同期まで完了。
 
 ### 現在の進捗サマリー（第0工程 完了時点）
 - **第0工程（設計基盤4ファイル）**：完了（`README.md`, `curriculum-and-roadmap.md`, `guidelines.md`, `PROGRESS.md`）
-- **本文全51章（うち既存Git統合ハブ1章）**：未着手 50 / 調査中 0 / 執筆中 0 / 検証済 1 / 完了 0
+- **本文全51章（うち既存Git統合ハブ1章）**：未着手 49 / 調査中 0 / 執筆中 0 / 検証済 2 / 完了 0
 
 ---
 
@@ -48,7 +48,7 @@
 
 | 章番号 | ファイル名 | 章タイトル | 重要度 | 難易度 | 事前調査 | フェーズ | ステータス | 備考 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **V2-C01** | `vol02-frontend/ch01-browser-rendering.md` | ブラウザの動作原理とHTMLの構造設計（DOM・セマンティクス・アクセシビリティ） | 必須 | 初級 | 標準 | Phase 6 | 未着手 | |
+| **V2-C01** | `src/content/docs/learn/vol02/ch01-browser-rendering.md` | ブラウザの動作原理とHTMLの構造設計（DOM・セマンティクス・アクセシビリティ） | 必須 | 初級 | 標準 | Phase 6 | 検証済 | 2026-12-30公開（ステップ式） |
 | **V2-C02** | `vol02-frontend/ch02-css-layout-and-design.md` | CSSの仕組みとレイアウト設計（ボックスモデル・Flexbox/Grid・カスケード・レスポンシブ） | 必須 | 初級 | **必須** | Phase 6 | 未着手 | CSS Baseline状況確認 |
 | **V2-C03** | `vol02-frontend/ch03-javascript-core.md` | JavaScriptの言語仕様と実行モデル（プロトタイプ・クロージャ・非同期Promise/async-await） | 必須 | 初級 | 標準 | Phase 7 | 未着手 | |
 | **V2-C04** | `vol02-frontend/ch04-dom-and-web-apis.md` | DOM操作・イベントモデル・ブラウザWeb API（Fetch・Storage・History等） | 必須 | 初級 | 標準 | Phase 7 | 未着手 | |
@@ -170,5 +170,5 @@
 - [ ] 必要に応じてタブレット（GoodNotes / Apple Books 等）または Google Drive へ取り込み、文字サイズと書き込み余白が実用に耐えるか確認する。
 
 ### Step 5：振り返りと設計書へのフィードバック反映
-- [ ] 通しテストで発見した課題（CSS調整、Mermaidノード数・改行ルール、10項目の過不足など）を `guidelines.md` および `build/` に反映する。
+- [ ] 通しテストで発見した課題（CSS調整、Mermaidノード数・改行ルール、章構成の過不足など）を `guidelines.md` に反映する。
 - [ ] `PROGRESS.md` の `V1-C01` ステータスを `完了` に更新し、Phase 2（第0巻）の執筆へ進む。
