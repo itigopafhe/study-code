@@ -15,7 +15,7 @@
 
 ### 現在の進捗サマリー（第0工程 完了時点）
 - **第0工程（設計基盤4ファイル）**：完了（`README.md`, `curriculum-and-roadmap.md`, `guidelines.md`, `PROGRESS.md`）
-- **本文全51章（うち既存Git統合ハブ1章）**：未着手 51 / 調査中 0 / 執筆中 0 / 検証済 0 / 完了 0
+- **本文全51章（うち既存Git統合ハブ1章）**：未着手 50 / 調査中 0 / 執筆中 0 / 検証済 1 / 完了 0
 
 ---
 
@@ -35,7 +35,7 @@
 
 | 章番号 | ファイル名 | 章タイトル | 重要度 | 難易度 | 事前調査 | フェーズ | ステータス | 備考 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **V1-C01** | `vol01-fundamentals/ch01-computer-architecture.md` | コンピュータの仕組み（CPU・メモリ・ストレージ・データ表現） | 必須 | 初級 | 標準 | **Phase 1** | 未着手 | **最小単位の通しテスト対象** |
+| **V1-C01** | `vol01-fundamentals/ch01-computer-architecture.md` | コンピュータの仕組み（CPU・メモリ・ストレージ・データ表現） | 必須 | 初級 | 標準 | **Phase 1** | 検証済 | **最小単位の通しテスト対象（実機表示・PDF確認待ち）** |
 | **V1-C02** | `vol01-fundamentals/ch02-os-and-process.md` | OSの基礎（プロセス・スレッド・仮想メモリ・ファイルシステム） | 必須 | 中級 | 標準 | Phase 3 | 未着手 | |
 | **V1-C03** | `vol01-fundamentals/ch03-network-basics.md` | インターネットとネットワークの基礎（階層モデル・IP・TCP/UDP・DNS） | 必須 | 初級 | 標準 | Phase 3 | 未着手 | |
 | **V1-C04** | `vol01-fundamentals/ch04-http-and-tls.md` | Webを支えるプロトコル（HTTP/1.1〜HTTP/3・TLS/暗号化・WebSocket） | 必須 | 中級 | **必須** | Phase 4 | 未着手 | HTTP/3・WebTransport確認 |
@@ -148,14 +148,14 @@
 本格的な量産執筆に入る前に、**第1巻 第1章（`vol01-fundamentals/ch01-computer-architecture.md`）のみ**を執筆し、「Markdown執筆 → HTML生成（Mermaid CDN） → PC/スマホ閲覧 → ブラウザPDF印刷 → タブレット書き込み確認」のエンドツーエンド工程を検証します。
 
 ### Step 1：リポジトリと最小ビルド基盤の準備
-- [ ] GitHub リポジトリを初期化し、第0工程の設計書4ファイル（`README.md`, `curriculum-and-roadmap.md`, `guidelines.md`, `PROGRESS.md`）をコミットする。
-- [ ] `vol01-fundamentals/` ディレクトリおよび `build/` ディレクトリを作成する。
-- [ ] `build/template.html`（固定バージョンの Mermaid.js CDN 読み込み付き）、`build/print.css`（A4縦・余白・改ページ制御）、`build/build-html.mjs`（Markdown → HTML 変換）の最小版を用意する。
+- [x] GitHub リポジトリ（`itigopafhe/study-code`）へ第0工程の設計書4ファイル（`README.md`, `curriculum-and-roadmap.md`, `guidelines.md`, `PROGRESS.md`）をコミットする。
+- [x] `vol01-fundamentals/` ディレクトリおよび `build/` ディレクトリを作成する。
+- [x] `build/template.html`（固定バージョンの Mermaid.js CDN 読み込み付き）、`build/print.css`（A4縦・余白・改ページ制御）、`build/build-html.mjs`（Markdown → HTML 変換）の最小版を用意する。
 
 ### Step 2：`V1-C01` 本文の執筆とフォーマット検証
-- [ ] `vol01-fundamentals/ch01-computer-architecture.md` を `guidelines.md` の冒頭メタデータ＋10項目＋`## 補足・Q&A` 構成で執筆する。
-- [ ] 理論中心の章の強弱ルール（2〜4項を手厚く、5項は2進数/UTF-8/浮動小数点誤差を確認する最小コード例）が機能しているか確認する。
-- [ ] 記憶階層（レジスタ/キャッシュ/RAM/SSD）とCPU命令実行サイクルの Mermaid 図を2枚（各10ノード以下）作成する。
+- [x] `vol01-fundamentals/ch01-computer-architecture.md` を `guidelines.md` の冒頭メタデータ＋10項目＋`## 補足・Q&A` 構成で執筆する。
+- [x] 理論中心の章の強弱ルール（2〜4項を手厚く、5項は2進数/UTF-8/浮動小数点誤差を確認する最小コード例）が機能しているか確認する。
+- [x] 記憶階層（レジスタ/キャッシュ/RAM/SSD）とCPU命令実行サイクルの Mermaid 図を2枚（各10ノード以下）作成する。
 - [ ] `guidelines.md` セクション7の「執筆後の品質チェックリスト」を全項目チェックする。
 
 ### Step 3：HTML出力と閲覧検証（PC・スマートフォン）

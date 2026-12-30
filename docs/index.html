@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ソフトウェア開発総合技術教科書（総合設計・リポジトリガイド） | ソフトウェア開発総合技術教科書</title>
+  <link rel="stylesheet" href="./assets/print.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-title" href="./index.html">ソフトウェア開発総合技術教科書</a>
+      <nav class="site-nav" aria-label="主要ナビゲーション">
+        <a href="./index.html" class="active">トップ</a>
+        <a href="./curriculum-and-roadmap.html">カリキュラム</a>
+        <a href="./guidelines.html">執筆規約</a>
+        <a href="./PROGRESS.html">進捗</a>
+        <a href="./vol01-fundamentals/ch01-computer-architecture.html">V1-C01</a>
+        <button class="print-btn" type="button" onclick="window.print()">PDF印刷</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc-content">
+    <h1 id="ソフトウェア開発総合技術教科書-総合設計-リポジトリガイド">ソフトウェア開発総合技術教科書（総合設計・リポジトリガイド）</h1>
+<h2 id="1.-プロジェクトの目的-対象読者-到達目標">1. プロジェクトの目的・対象読者・到達目標</h2>
+<h3 id="プロジェクトの目的">プロジェクトの目的</h3>
+<p>本プロジェクトは、ソフトウェア開発に必要な知識を「表面的な手順や用語の暗記」ではなく「仕組みと設計判断の体系」として網羅した、日本語の総合技術教科書を制作・運用することを目的としています。プログラミング初学者から実務で通用する設計・運用能力を身につけたい開発者までを継続的に支える、長期運用可能なリファレンス兼教材を目指します。</p>
+<h3 id="対象読者">対象読者</h3>
+<ul>
+<li><strong>初学者</strong>：これからプログラミングやWeb・アプリ開発を学び始める学習者。断片的なチュートリアルではなく、全体像と基礎原理から着実に理解したい人。</li>
+<li><strong>実務移行層・ジュニア開発者</strong>：コードは書けるようになったが、ネットワーク・DB・認証・インフラ・設計原則などのつながりを体系的に整理したい人。</li>
+<li><strong>AI時代の開発者</strong>：CodexなどのAIコーディングエージェントを活用しつつ、生成されたコードや設計をブラックボックスにせず、自分の頭でレビュー・判断できるようになりたい人。</li>
+</ul>
+<h3 id="到達目標">到達目標</h3>
+<p>本教科書を通読・実践した読者が、以下の3つの状態に到達することを目標とします。</p>
+<ol>
+<li><strong>根本原理からの一貫理解</strong>：ソフトウェアがハードウェア・OS・ネットワーク・ランタイムの上でどのような仕組みで動き、どの技術がどう連携して公開・運用されるかを根本から説明できる。</li>
+<li><strong>マルチプラットフォームの設計判断</strong>：Web、スマートフォン（iOS/Android）、デスクトップの各プラットフォームの特性と制約を踏まえ、要件に応じた適切な技術選定とアーキテクチャ設計ができる。</li>
+<li><strong>AI生成物の検証・審美眼</strong>：AIコーディングエージェントが生成したコード、設計案、インフラ構成について、動作原理・セキュリティ・保守性・性能の観点から妥当性を評価し、問題点を特定・修正できる。</li>
+</ol>
+<h3 id="教育方針-4原則">教育方針（4原則）</h3>
+<ol>
+<li><strong>背景と原理の重視</strong>：用語の定義やAPIの使い方だけで終わらせず、その技術が生まれた歴史的背景、解決しようとしている課題、内部の動作原理を必ず説明する。</li>
+<li><strong>論理の飛躍を許さない</strong>：前提知識から結論・設計判断に至るまでの論理的なつながりを省略せず、必要な前提章への参照を明示する。</li>
+<li><strong>普遍的原理とバージョン依存仕様の分離</strong>：長年にわたり通用する基礎理論（計算機科学・プロトコル・設計原則）と、特定製品・フレームワークの操作方法やバージョン依存の仕様を明確に区別して記述する。</li>
+<li><strong>重要度に応じた解説の濃淡</strong>：すべての技術を均一な深さで扱わず、4段階の重要度（<code>必須</code> / <code>重要</code> / <code>発展</code> / <code>参考</code>）に応じて解説の粒度と演習の比重を調整する。</li>
+</ol>
+<hr />
+<h2 id="2.-確定した分冊構成-全7巻-全51章">2. 確定した分冊構成（全7巻・全51章）</h2>
+<p>知識の依存関係、学習負荷の段階的な上昇、および1巻あたりの適切な分量を考慮し、仮案を精査した結果、以下の<strong>全7巻（第0巻〜第6巻）構成</strong>を確定版とします。</p>
+<div class="table-wrap"><table><thead><tr><th>巻</th><th>タイトル</th><th>担当領域</th><th>章数</th><th>分冊の理由と位置づけ</th></tr></thead><tbody>
+<tr><td><strong>第0巻</strong></td><td>全体ロードマップ・学習体系・開発の全体像</td><td>開発の全体俯瞰、AI時代の学習法、プラットフォーム選定の基礎</td><td>3章</td><td>細部に入る前に「地図」を渡し、各巻で学ぶ技術が全体のどこに位置づくかを迷子にならずに把握させる導入巻。</td></tr>
+<tr><td><strong>第1巻</strong></td><td>コンピュータとOS・ネットワーク・プログラミング基礎</td><td>計算機構造、OS、ネットワーク、HTTP/TLS、プログラミング原理、データ構造とアルゴリズム、パラダイム、並行処理</td><td>8章</td><td>Web・モバイル・デスクトップ・AIのすべてに共通する「普遍的な土台」を1冊に集約。言語やFWに依存しない基礎体力を養う。</td></tr>
+<tr><td><strong>第2巻</strong></td><td>HTML・CSS・JavaScript・TypeScript・フロントエンド開発</td><td>ブラウザ描画、HTML/CSS、JS実行モデル、DOM/Web API、TypeScript、モダンフロントエンド、性能・アクセシビリティ</td><td>7章</td><td>ユーザーが直接触れるWebクライアント層に特化。ブラウザの動作原理から型安全なUIアーキテクチャまでを連続的に理解させる。</td></tr>
+<tr><td><strong>第3巻</strong></td><td>バックエンド開発・API・データベース・認証・認可・セキュリティ</td><td>サーバーサイド実行モデル、API設計、RDB/SQL、トランザクション/NoSQL、認証、認可、Webセキュリティ</td><td>7章</td><td>データの永続化・ビジネスロジック・安全性は不可分であるため1冊に統合。APIとDBを学んだ直後に認証・認可・セキュリティを繋げることで実践的な防御設計が身につく。</td></tr>
+<tr><td><strong>第4巻</strong></td><td>開発環境・Git・設計・テスト・インフラ・CI/CD</td><td>開発環境/CLI、Gitとチーム開発（既存資産統合）、開発工程、ソフトウェア設計、テスト、Linux/コンテナ、クラウド/インフラ、CI/CD</td><td>8章</td><td>「動くコードを書く」段階から「チームで安全に作り・テストし・本番へ届ける」実務エンジニアリング基盤を1冊に統合。Git分野を既存資産統合とすることで新規執筆量も他巻と均衡させた。</td></tr>
+<tr><td><strong>第5巻</strong></td><td>スマートフォンアプリ開発・デスクトップアプリ開発</td><td>モバイルOS制約、iOS/Androidネイティブ比較、クロスプラットフォーム（Flutter/RN/KMP）、ストア公開・運用、デスクトップ（Electron/Tauri）、配布・署名</td><td>6章</td><td>ブラウザ外で動作するクライアントアプリ群を集約。OS固有のライフサイクル・権限・配布審査・IPCなど、Webとの設計上の違いを対比的に学ぶ。</td></tr>
+<tr><td><strong>第6巻</strong></td><td>AI時代のソフトウェア開発と実践アプリケーション開発</td><td><strong>第1部</strong>：LLM原理、RAG、エージェント/MCP/A2A、AIコーディング活用とレビュー、AI安全性・評価（5章）&lt;br&gt;<strong>第2部</strong>：実践アプリ開発7題材（7章）</td><td>12章</td><td>第1〜5巻の総仕上げ。前半で現代必須となったAI活用・組込み技術を体系化し、後半の7題材で全巻の知識を横断的に統合する。</td></tr>
+</tbody></table></div>
+<h3 id="巻同士の関係">巻同士の関係</h3>
+<ul>
+<li><strong>縦の基礎積み上げ（第0巻 → 第1巻 → 第2巻・第3巻 → 第4巻）</strong>：第1巻の計算機・ネットワーク・プログラミング基礎を土台に、第2巻（フロントエンド）と第3巻（バックエンド・DB・セキュリティ）でWebシステムの全体を構成し、第4巻でチーム開発・設計・テスト・インフラ運用の実務基盤を固めます。</li>
+<li><strong>横のプラットフォーム展開（第2巻・第3巻・第4巻 → 第5巻）</strong>：Web開発で得たUI設計・API通信・認証・CI/CDの知識を前提に、第5巻でモバイル・デスクトップ固有の制約と実装方式へ拡張します。</li>
+<li><strong>AI時代の統合と実践（第1〜5巻 → 第6巻）</strong>：第6巻第1部は第1〜4巻（特にAPI・セキュリティ・テスト・設計）の知識を前提とし、第6巻第2部（7題材）は各難易度に応じて第1〜6巻前半の該当章を参照しながら手を動かす構成です。</li>
+</ul>
+<h3 id="既存-git技術教科書-の統合方針-第4巻-第2章">既存『Git技術教科書』の統合方針（第4巻 第2章）</h3>
+<p>第4巻の「Gitとチーム開発」領域については、手元に存在する既存のGit技術教科書（Markdown）を重複執筆せず、以下の<strong>ハブ章統合方式</strong>で組み込みます。</p>
+<ol>
+<li><strong>配置場所</strong>：既存Git技術教科書のMarkdown一式をリポジトリ内の <code>external/git-textbook/</code> に配置します（Gitサブモジュール、または単一リポジトリ内の独立サブディレクトリとして管理）。</li>
+<li><strong>ハブ章の役割（<code>vol04-engineering-ops/ch02-git-and-team-workflow.md</code>）</strong>：</li>
+</ol>
+<p>- 本教科書全体におけるバージョン管理とチーム開発の位置づけ（開発環境・コードレビュー・CI/CD・AI生成コードの差分検証との接続）を解説します。<br />- 基礎操作・ブランチ戦略・コンフリクト解消などの詳細解説は、<code>external/git-textbook/</code> 内の該当章へ相対リンクで誘導します。<br />- 既存Git教科書に不足している「本教科書固有の接続トピック」（例：AIコーディングエージェント利用時のコミット粒度と差分レビュー、GitHub Issueを使った学習メモ・訂正管理など）のみをハブ章側で補完します。</p>
+<ol>
+<li><strong>原本管理上の注意</strong>：既存Git教科書側のファイル構造や見出しを変更する場合は、<code>vol04-engineering-ops/ch02-git-and-team-workflow.md</code> 内の相対リンク切れ検証を必ず実施します。</li>
+</ol>
+<hr />
+<h2 id="3.-第6巻-実践編-7題材の設計表">3. 第6巻「実践編」7題材の設計表</h2>
+<p>第6巻第2部（<code>V6-C06</code>〜<code>V6-C12</code>）では、単なるハンズオン手順書ではなく「要件整理 → 技術選定の根拠 → アーキテクチャ設計 → 実装の勘所 → テスト・セキュリティ・公開チェック」の観点で7つの題材を扱います。</p>
+<div class="table-wrap"><table><thead><tr><th>章番号</th><th>題材名</th><th>前提知識（必須レベル）</th><th>学ぶ目的・到達点</th><th>想定技術（例・普遍原理を優先）</th><th>関連する章</th></tr></thead><tbody>
+<tr><td><strong>V6-C06</strong></td><td><strong>題材1：基本Webサイト</strong></td><td>HTML/CSS基礎、ブラウザの仕組み、Git基本操作</td><td>セマンティックな文書構造、レスポンシブレイアウト、アクセシビリティ、静的ホスティングによる公開までの最小サイクルを完走する。</td><td>HTML5, CSS（Flexbox/Grid）, 最小限のVanilla JS, GitHub Pages / 静的ホスティング</td><td>V1-C03, V1-C04, V2-C01, V2-C02, V2-C04, V2-C07, V4-C01, V4-C02</td></tr>
+<tr><td><strong>V6-C07</strong></td><td><strong>題材2：DB利用Webアプリ</strong></td><td>Web基礎、プログラミング基礎、SQL/RDB基礎、HTTPの基礎</td><td>クライアント・サーバー・DBの3層構造を設計し、ERモデリング、CRUD API、バリデーション、トランザクション整合性を実装・検証できる。</td><td>TypeScript, Node.js（標準APIまたは軽量FW）, PostgreSQL または SQLite, ORM/クエリビルダー</td><td>V1-C05, V2-C03, V2-C05, V2-C06, V3-C01, V3-C02, V3-C03, V3-C04, V4-C05</td></tr>
+<tr><td><strong>V6-C08</strong></td><td><strong>題材3：認証付きWebアプリ</strong></td><td>題材2の内容、認証・認可の仕組み、Webセキュリティ基礎</td><td>パスワードハッシュ化、セッション/トークン管理、RBACによる認可制御、CSRF/XSS/SQLi対策を組み込んだ安全なWebアプリを構築できる。</td><td>TypeScript, フルスタックWeb構成（またはSPA+API）, RDB, セッション管理/OAuth 2.1(PKCE)・Passkeys</td><td>V3-C05, V3-C06, V3-C07, V4-C04, V4-C05, V4-C08</td></tr>
+<tr><td><strong>V6-C09</strong></td><td><strong>題材4：外部API利用アプリ</strong></td><td>HTTP/非同期処理、API設計、キャッシュ・エラー処理の基礎</td><td>外部サービスの不安定さ（遅延・障害・レート制限・仕様変更）を前提に、タイムアウト・リトライ・キャッシュ・シークレット管理を設計できる。</td><td>TypeScript, サーバーサイドプロキシ（BFF）, キャッシュ（メモリ/KV）, OpenAPI型生成, CI自動テスト</td><td>V1-C04, V1-C08, V2-C03, V3-C01, V3-C02, V3-C04, V4-C06, V4-C07</td></tr>
+<tr><td><strong>V6-C10</strong></td><td><strong>題材5：スマートフォンアプリ</strong></td><td>フロントエンド/状態管理、API通信、モバイルOS制約の理解</td><td>モバイル特有のライフサイクル・権限管理・オフライン永続化・ネイティブ機能（カメラ/通知等）連携を踏まえたアプリ設計とビルド手順を習得する。</td><td>Flutter または React Native（TypeScript）, ローカルDB（SQLite等）, REST API連携</td><td>V2-C06, V3-C02, V3-C05, V5-C01, V5-C02, V5-C03, V5-C04</td></tr>
+<tr><td><strong>V6-C11</strong></td><td><strong>題材6：デスクトップアプリ</strong></td><td>OS基礎（プロセス/ファイルシステム）、フロントエンド基礎</td><td>ローカルファイルシステムへの安全なアクセス、フロントエンドとネイティブ側のIPC（プロセス間通信）、最小権限設計とパッケージングを理解する。</td><td>Tauri（Web UI + Rust）または Electron（TypeScript）, ローカルストレージ/FS API</td><td>V1-C02, V2-C05, V4-C01, V4-C08, V5-C05, V5-C06</td></tr>
+<tr><td><strong>V6-C12</strong></td><td><strong>題材7：AI搭載アプリ</strong></td><td>Webアプリ開発全般、API設計、認証・セキュリティ、LLM/RAG/MCPの基礎</td><td>LLM APIのストリーミング応答・構造化出力、RAGによる根拠付き回答、MCPツール連携、プロンプトインジェクション対策、自動評価（Evals）を統合実装する。</td><td>TypeScript / Python, LLM API, ベクトル検索（pgvector等）, MCP（最新仕様準拠）, 評価ハーネス</td><td>V3-C02, V3-C07, V4-C05, V6-C01, V6-C02, V6-C03, V6-C04, V6-C05</td></tr>
+</tbody></table></div>
+<p>※題材ごとの具体的なフレームワーク・ライブラリおよびバージョンは、執筆直前の事前調査で最新安定版を確認したうえで確定し、本文では「なぜこの技術を選んだか」「他技術へ置き換える場合の境界」を明記します。</p>
+<hr />
+<h2 id="4.-リポジトリのディレクトリ構成">4. リポジトリのディレクトリ構成</h2>
+<p>本プロジェクトは GitHub リポジトリを唯一の原本（Single Source of Truth）とし、以下のディレクトリ構成で管理します。</p>
+<pre><code class="language-text">study-code/
+├── README.md                          # 本ファイル（プロジェクト全体設計・運用ガイド）
+├── curriculum-and-roadmap.md          # 全巻・全章の詳細目次、メタデータ、ロードマップ、依存関係図
+├── guidelines.md                      # 執筆フォーマット、調査・出典、Mermaid、HTML/PDF変換、品質チェック
+├── PROGRESS.md                        # 全51章の進捗管理、執筆フェーズ計画、通しテストチェックリスト
+│
+├── vol00-overview/                    # 第0巻：全体ロードマップ・学習体系・開発の全体像（3章）
+│   ├── ch01-how-software-works.md
+│   ├── ch02-learning-strategy-and-ai.md
+│   └── ch03-platform-landscape.md
+├── vol01-fundamentals/                # 第1巻：コンピュータとOS・ネットワーク・プログラミング基礎（8章）
+│   ├── ch01-computer-architecture.md
+│   └── ... (ch02〜ch08)
+├── vol02-frontend/                    # 第2巻：HTML・CSS・JS・TS・フロントエンド開発（7章）
+│   └── ... (ch01〜ch07)
+├── vol03-backend-security/            # 第3巻：バックエンド・API・DB・認証・認可・セキュリティ（7章）
+│   └── ... (ch01〜ch07)
+├── vol04-engineering-ops/             # 第4巻：開発環境・Git・設計・テスト・インフラ・CI/CD（8章）
+│   ├── ch01-dev-environment-cli.md
+│   ├── ch02-git-and-team-workflow.md  # 既存Git技術教科書との統合ハブ章
+│   └── ... (ch03〜ch08)
+├── vol05-mobile-desktop/              # 第5巻：スマホアプリ開発・デスクトップアプリ開発（6章）
+│   └── ... (ch01〜ch06)
+├── vol06-ai-and-practice/             # 第6巻：AI時代のソフトウェア開発と実践7題材（12章）
+│   ├── ch01-llm-mechanics.md
+│   └── ... (ch02〜ch12)
+│
+├── external/
+│   └── git-textbook/                  # 既存『Git技術教科書』Markdown一式（サブモジュールまたは統合配置）
+│
+├── assets/                            # 共通画像・図版（Mermaidで表現困難な図表のみ配置）
+│   └── images/
+│
+├── build/                             # HTML出力・閲覧用テンプレートおよび変換スクリプト
+│   ├── template.html                  # Mermaid.js CDN読み込み・印刷用CSSを含むHTMLテンプレート
+│   ├── print.css                      # ブラウザPDF印刷・タブレット書き込み向け余白・改ページ制御CSS
+│   └── build-html.mjs                 # Markdown → HTML 変換スクリプト（GitHub Pages出力用）
+│
+└── dist/                              # 生成されたHTML出力先（.gitignore対象、GitHub ActionsでPagesへ公開）</code></pre>
+<hr />
+<h2 id="5.-vs-code-githubを使った学習およびビルド-追記-訂正の進め方">5. VS Code・GitHubを使った学習およびビルド・追記・訂正の進め方</h2>
+<h3 id="原本管理と配布の基本フロー">原本管理と配布の基本フロー</h3>
+<ol>
+<li><strong>原本（Single Source of Truth）</strong>：すべての編集はローカルの VS Code で Markdown ファイルに対して行い、GitHub リポジトリへコミット・プッシュします。</li>
+<li><strong>HTML出力（PC・スマホ閲覧用）</strong>：Markdown から <code>build/build-html.mjs</code>（または静的サイトジェネレータ）で HTML を生成し、Mermaid.js を CDN から読み込む構成で GitHub Pages 等に公開します。スマホ・PCのブラウザでいつでも最新版の図解付きテキストを閲覧できます。</li>
+<li><strong>PDF出力（タブレット書き込み・印刷用）</strong>：AI環境での自動PDF変換は Mermaid 図解の描画崩れや日本語フォント欠落の原因となるため採用しません。代わりに以下のいずれかを使用します。</li>
+</ol>
+<p>- <strong>推奨（ブラウザ印刷）</strong>：生成した HTML 版を Chrome / Edge / Safari で開き、<code>print.css</code> が適用された状態で「PDFに保存」を実行する。<br />- <strong>代替（VS Code拡張）</strong>：ローカルの VS Code で <code>Markdown Preview Enhanced</code> 等の拡張機能を用い、Mermaid 描画を確認したうえでブラウザ経由またはローカル出力で PDF 化する。</p>
+<ol>
+<li><strong>Google Drive 併用</strong>：生成した Markdown 一式の受け渡しや、タブレット取り込み用の確定版 HTML・PDF を共有・保管する必要がある場合は、Google Drive の指定フォルダへエクスポート・同期します（ただし、編集は必ず GitHub 側の原本に対して行い、Drive 側を直接編集しないこと）。</li>
+</ol>
+<h3 id="学習中の疑問記録と追記-訂正ワークフロー">学習中の疑問記録と追記・訂正ワークフロー</h3>
+<p>学習を進めていく中で生じた疑問・誤記の発見・最新仕様への追従は、以下の手順で処理します。</p>
+<ol>
+<li><strong>記録（スマホ・タブレット学習中）</strong>：</li>
+</ol>
+<p>- 疑問点や誤植を見つけたら、その場で本文を無理に編集せず、GitHub Issue に起票します（ラベル例：<code>question</code>、<code>errata</code>、<code>spec-update</code>）。<br />- Issue には「対象章ID（例：<code>V1-C01</code>）」「該当見出し」「疑問・指摘内容」の3点をメモします。</p>
+<ol>
+<li><strong>検証と反映（PC・VS Code作業時）</strong>：</li>
+</ol>
+<p>- PC で一次情報（公式仕様書・公式ドキュメント）を確認したうえで原本 Markdown を修正します。<br />- <strong>誤記・事実誤認</strong>：本文を直接訂正し、必要なら改訂履歴またはコミットメッセージに根拠を残します。<br />- <strong>学習中の疑問・深掘り補足</strong>：本文の論理展開や難易度が混濁しないよう、各章の末尾に設けた <strong><code>## 補足・Q&amp;A</code></strong> エリアに Q&amp;A 形式で追記します（詳細は <code>guidelines.md</code> を参照）。</p>
+<ol>
+<li><strong>再ビルドと進捗更新</strong>：</li>
+</ol>
+<p>- 修正をコミット・プッシュして HTML 版（GitHub Pages）を更新し、大きな改訂があった章は必要に応じて PDF を再出力してタブレット側を差し替えます。<br />- 該当の GitHub Issue をクローズします。</p>
+<hr />
+<h2 id="6.-設計書一覧-第0工程-成果物">6. 設計書一覧（第0工程 成果物）</h2>
+<p>本リポジトリの設計基盤は以下の4ファイルで構成されます。執筆・レビュー・改訂の際は、常にこれらを基準としてください。</p>
+<ul>
+<li><code>README.md</code>（本ファイル）：目的、分冊構成、実践7題材設計、リポジトリ構成、学習・運用フロー</li>
+<li><code>curriculum-and-roadmap.md</code>：全7巻・全51章の詳細目次、各章メタデータ、学習ロードマップ、Mermaid依存関係図</li>
+<li><code>guidelines.md</code>：10項目共通執筆フォーマット、追記・訂正ルール、公式仕様書一覧、2026年12月時点の事前調査必須領域、命名・Mermaid・HTML/PDF規約、品質チェックリスト</li>
+<li><code>PROGRESS.md</code>：全51章の進捗管理テーブル、小分け執筆フェーズ計画、最小単位の通しテスト（<code>V1-C01</code>）検証チェックリスト</li>
+</ul>
+  </main>
+
+  <footer class="site-footer">
+    <span>Single Source of Truth: GitHub (itigopafhe/study-code) — Markdown → HTML (Mermaid CDN)</span>
+  </footer>
+
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: "neutral",
+      securityLevel: "strict",
+      flowchart: {
+        useMaxWidth: true,
+        htmlLabels: true
+      }
+    });
+  </script>
+</body>
+</html>
