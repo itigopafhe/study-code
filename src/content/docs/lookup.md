@@ -7,12 +7,12 @@ description: 正式用語を知らなくても、症状ややりたいこと・�
 
 | 困りごと・やりたいこと | 正式用語 | 行き先 |
 | --- | --- | --- |
-| 日本語が文字化けする | 文字コード、UTF-8、エンコーディング | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#4-ステップ3文字コードとutf-8--あが3バイトになる理由) |
-| 金額計算が1円ずれる、0.1 + 0.2 が 0.3 にならない | 浮動小数点、丸め誤差、Decimal | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#6-ステップ5浮動小数点--01--02-が-03-にならない理由) |
-| 「10文字」と「10バイト」で混乱する、絵文字で文字数がずれる | バイト長、コードポイント、書記素クラスタ | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#4-ステップ3文字コードとutf-8--あが3バイトになる理由) |
-| データの並び方で処理が極端に遅くなる | キャッシュ、記憶階層、局所性 | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#5-ステップ4記憶階層とキャッシュ--並び方で速さが変わる理由) |
-| 負の数がどう表されるか分からない、整数が上限で巻き戻る | 2の補数、オーバーフロー | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#3-ステップ2整数と2の補数--引き算を足し算で済ませる) |
-| メモリ不足で急に遅くなる | 記憶階層、スワップ、キャッシュ | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#5-ステップ4記憶階層とキャッシュ--並び方で速さが変わる理由) |
+| 日本語が文字化けする | 文字コード、UTF-8、エンコーディング | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#4-文字の表現文字コードとutf-8) |
+| 金額計算が1円ずれる、0.1 + 0.2 が 0.3 にならない | 浮動小数点、丸め誤差、Decimal | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#5-小数の表現浮動小数点とその限界) |
+| 「10文字」と「10バイト」で混乱する、絵文字で文字数がずれる | バイト長、コードポイント、書記素クラスタ | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#4-文字の表現文字コードとutf-8) |
+| データの並び方で処理が極端に遅くなる | キャッシュ、記憶階層、局所性 | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#6-データの置き場所記憶階層とキャッシュ) |
+| 負の数がどう表されるか分からない、整数が上限で巻き戻る | 2の補数、オーバーフロー | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#3-整数の表現と2の補数) |
+| メモリ不足で急に遅くなる | 記憶階層、スワップ、キャッシュ | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#6-データの置き場所記憶階層とキャッシュ) |
 | スマホで開くと文字が極端に小さい | viewport、表示幅 | [V2-C01 ブラウザの動作原理とHTMLの構造設計](/study-code/learn/vol02/ch01-browser-rendering/#10-ステップ9headの中身) |
 | 読み上げでメニューと本文の区別がつかない、見出し移動がうまくいかない | セマンティックHTML、見出し階層、ランドマーク | [V2-C01 ブラウザの動作原理とHTMLの構造設計](/study-code/learn/vol02/ch01-browser-rendering/#8-ステップ7意味のあるタグ選び) |
 | リンクを押してもファイルが見つからない、画像が表示されない | 相対パス、絶対URL、src、alt | [V2-C01 ブラウザの動作原理とHTMLの構造設計](/study-code/learn/vol02/ch01-browser-rendering/#6-ステップ5リンクと画像) |
