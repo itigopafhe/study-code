@@ -156,3 +156,21 @@ study-code/
 - `curriculum-and-roadmap.md`：全7巻・全51章の詳細目次、各章メタデータ、学習ロードマップ、Mermaid依存関係図
 - `guidelines.md`：10項目共通執筆フォーマット、追記・訂正ルール、公式仕様書一覧、2026年12月時点の事前調査必須領域、命名・Mermaid・HTML/PDF規約、品質チェックリスト
 - `PROGRESS.md`：全51章の進捗管理テーブル、小分け執筆フェーズ計画、最小単位の通しテスト（`V1-C01`）検証チェックリスト
+
+---
+
+## 公開サイトの構成とビルド（2026-12-30 更新）
+
+公開サイトは Astro Starlight で生成します。自作Markdown変換（旧 `build/`）は廃止しました。
+
+- 公開ページの原本: `src/content/docs/`（トップ、はじめに、巻の一覧、章、学習ルート、逆引き、用語集、実践題材、学習ログ、更新履歴、この教科書について）
+- 設計書4ファイル（本ファイル、`curriculum-and-roadmap.md`、`guidelines.md`、`PROGRESS.md`）はリポジトリ側の内部資料として残し、公開サイトには出しません。
+- 章の原本は `src/content/docs/learn/` 配下に置きます（例: V1-C01 は `src/content/docs/learn/vol01/ch01-computer-architecture.md`）。
+
+```bash
+npm install
+npm run dev    # ローカルプレビュー
+npm run build  # docs/ へ出力（GitHub Pages は main の /docs から配信）
+```
+
+ビルド出力 `docs/` は Pages 配信用にコミットします。本文や構成を変えたら、`npm run build` の結果も一緒にコミットしてください。

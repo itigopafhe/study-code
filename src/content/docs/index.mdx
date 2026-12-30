@@ -1,0 +1,81 @@
+---
+title: ソフトウェア開発総合技術教科書
+description: 用語の暗記ではなく、仕組みと設計判断から学ぶ、執筆中の日本語教科書です。
+template: splash
+hero:
+  tagline: 用語の暗記ではなく、仕組みと設計判断から学ぶ、執筆中の日本語教科書です。現在 1章公開中・全51章を計画中。
+  actions:
+    - text: ここから読む
+      link: /study-code/start/
+      icon: right-arrow
+    - text: 困りごとから探す
+      link: /study-code/lookup/
+      icon: magnifier
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## 3つの入口
+
+<CardGrid>
+  <Card title="読む" icon="open-book">
+    巻と章の順番に、基礎原理から積み上げて学びます。[巻の一覧へ](/study-code/learn/)
+  </Card>
+  <Card title="引く" icon="magnifier">
+    正式用語を知らなくても、「文字化けする」「金額がずれる」のような困りごとから探せます。[逆引きへ](/study-code/lookup/)
+  </Card>
+  <Card title="作る" icon="rocket">
+    実践題材を先に見て、必要な章へ戻りながら手を動かします。[実践題材へ](/study-code/projects/)
+  </Card>
+</CardGrid>
+
+## 目的別ルート
+
+<CardGrid>
+  <LinkCard
+    title="A: 最初のWebサイトを公開する（7章）"
+    description="開発環境とGit、HTML・CSS・JavaScriptの基礎から、静的サイトの公開まで。"
+    href="/study-code/routes/web-first/"
+  />
+  <LinkCard
+    title="B: DBと認証のあるWebアプリを作る（12章）"
+    description="ネットワークとHTTP、API・DB・認証・セキュリティを統合してWebアプリを構築。"
+    href="/study-code/routes/web-app/"
+  />
+  <LinkCard
+    title="C: AI生成コードをレビューする（6章）"
+    description="AIの生成物をブラックボックスにせず、原理から検証・判断できるように。"
+    href="/study-code/routes/ai-review/"
+  />
+</CardGrid>
+
+## いま読める章
+
+<LinkCard
+  title="第1巻 第1章：コンピュータの仕組み（CPU・メモリ・ストレージ・データ表現）"
+  description="文字化けや 0.1 + 0.2 の丸め誤差がなぜ起きるのかを、ビット列と記憶階層から説明します。"
+  href="/study-code/learn/vol01/ch01-computer-architecture/"
+/>
+
+## 全体マップ（全7巻・51章を計画中）
+
+| 巻 | 内容 | 公開状況 |
+| --- | --- | --- |
+| 第0巻 | 全体ロードマップ・学習体系 | 執筆予定 |
+| 第1巻 | コンピュータとOS・ネットワーク・プログラミング基礎 | 1章公開中 |
+| 第2巻 | HTML・CSS・JavaScript・TypeScript・フロントエンド | 執筆予定 |
+| 第3巻 | バックエンド・API・データベース・認証・セキュリティ | 執筆予定 |
+| 第4巻 | 開発環境・Git・設計・テスト・インフラ・CI/CD | 執筆予定 |
+| 第5巻 | スマートフォン／デスクトップアプリ | 執筆予定 |
+| 第6巻 | AI時代の開発と実践アプリケーション開発 | 執筆予定 |
+
+## 逆引きの例
+
+- 日本語が[文字化けする](/study-code/lookup/) → 文字コード・UTF-8
+- 金額計算が[1円ずれる](/study-code/lookup/) → 浮動小数点・丸め誤差
+- 画面が[左右に動く、右端が切れる](/study-code/lookup/) → 横はみ出し・overflow（執筆予定）
+
+## 更新履歴（最新）
+
+- 2026-12-30: 公開サイトの構成を刷新し、第1巻 第1章を公開。[更新履歴](/study-code/changelog/) ／ [この教科書について](/study-code/about/)

@@ -1,186 +1,89 @@
-<!doctype html>
-<html lang="ja">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ソフトウェア開発総合技術教科書（総合設計・リポジトリガイド） | ソフトウェア開発総合技術教科書</title>
-  <link rel="stylesheet" href="./assets/print.css" />
-</head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="site-title" href="./index.html">ソフトウェア開発総合技術教科書</a>
-      <nav class="site-nav" aria-label="主要ナビゲーション">
-        <a href="./index.html" class="active">トップ</a>
-        <a href="./curriculum-and-roadmap.html">カリキュラム</a>
-        <a href="./guidelines.html">執筆規約</a>
-        <a href="./PROGRESS.html">進捗</a>
-        <a href="./vol01-fundamentals/ch01-computer-architecture.html">V1-C01</a>
-        <button class="print-btn" type="button" onclick="window.print()">PDF印刷</button>
-      </nav>
-    </div>
-  </header>
-
-  <main class="doc-content">
-    <h1 id="ソフトウェア開発総合技術教科書-総合設計-リポジトリガイド">ソフトウェア開発総合技術教科書（総合設計・リポジトリガイド）</h1>
-<h2 id="1.-プロジェクトの目的-対象読者-到達目標">1. プロジェクトの目的・対象読者・到達目標</h2>
-<h3 id="プロジェクトの目的">プロジェクトの目的</h3>
-<p>本プロジェクトは、ソフトウェア開発に必要な知識を「表面的な手順や用語の暗記」ではなく「仕組みと設計判断の体系」として網羅した、日本語の総合技術教科書を制作・運用することを目的としています。プログラミング初学者から実務で通用する設計・運用能力を身につけたい開発者までを継続的に支える、長期運用可能なリファレンス兼教材を目指します。</p>
-<h3 id="対象読者">対象読者</h3>
+<!DOCTYPE html><html lang="ja" dir="ltr" data-theme="dark" data-has-hero data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>ソフトウェア開発総合技術教科書 | ソフトウェア開発総合技術教科書</title><link rel="canonical" href="https://itigopafhe.github.io/study-code/"/><link rel="sitemap" href="/study-code/sitemap-index.xml"/><link rel="shortcut icon" href="/study-code/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.5.5"/><meta name="generator" content="Starlight v0.43.4"/><meta property="og:locale" content="ja"/><meta property="og:site_name" content="ソフトウェア開発総合技術教科書"/><meta name="description" content="用語の暗記ではなく、仕組みと設計判断から学ぶ、執筆中の日本語教科書です。"/><meta property="og:type" content="website"/><meta property="og:title" content="ソフトウェア開発総合技術教科書"/><meta property="og:description" content="用語の暗記ではなく、仕組みと設計判断から学ぶ、執筆中の日本語ソフトウェア開発教科書。読む・引く・作るの3つの入口から学べます。"/><meta property="og:url" content="https://itigopafhe.github.io/study-code/"/><meta name="twitter:card" content="summary"/><script>
+	(() => {
+		const storedTheme =
+			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
+		const theme =
+			storedTheme ||
+			(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+		document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+	})();
+</script><link rel="stylesheet" href="/study-code/_astro/print.C9eyqPGL.css" media="print"><link rel="stylesheet" href="/study-code/_astro/common.CZW4EpQM.css"><style>@layer starlight.components.icon{svg[data-astro-cid-hkc32dio]{color:var(--sl-icon-color);font-size:var(--sl-icon-size,1em);width:1em;height:1em;overflow:visible}}
+</style><script type="module" src="/study-code/_astro/page.BSPoJhDv.js"></script><style>@layer starlight.components{.card[data-astro-cid-oag6qnet]{--sl-card-border:var(--sl-color-purple);--sl-card-bg:var(--sl-color-purple-low);border:1px solid var(--sl-color-gray-5);background-color:var(--sl-color-black);flex-direction:column;gap:clamp(.5rem,.125rem + 1vw,1rem);padding:clamp(1rem,.125rem + 3vw,2.5rem)}.card[data-astro-cid-oag6qnet]:nth-child(4n+1){--sl-card-border:var(--sl-color-orange);--sl-card-bg:var(--sl-color-orange-low)}.card[data-astro-cid-oag6qnet]:nth-child(4n+3){--sl-card-border:var(--sl-color-green);--sl-card-bg:var(--sl-color-green-low)}.card[data-astro-cid-oag6qnet]:nth-child(4n+4){--sl-card-border:var(--sl-color-red);--sl-card-bg:var(--sl-color-red-low)}.card[data-astro-cid-oag6qnet]:nth-child(4n+5){--sl-card-border:var(--sl-color-blue);--sl-card-bg:var(--sl-color-blue-low)}.title[data-astro-cid-oag6qnet]{font-weight:600;font-size:var(--sl-text-h4);color:var(--sl-color-white);line-height:var(--sl-line-height-headings);align-items:center;gap:1rem}.card[data-astro-cid-oag6qnet] .icon[data-astro-cid-oag6qnet]{border:1px solid var(--sl-card-border);background-color:var(--sl-card-bg);border-radius:.25rem;flex-shrink:0;padding:.2em}.card[data-astro-cid-oag6qnet] .body[data-astro-cid-oag6qnet]{font-size:clamp(var(--sl-text-sm), calc(.5rem + 1vw), var(--sl-text-body));margin:0}.card-grid[data-astro-cid-7qmvx3iy]{grid-template-columns:100%;gap:1rem;display:grid}.card-grid[data-astro-cid-7qmvx3iy]>*{margin-top:0!important}@media (width>=50rem){.card-grid[data-astro-cid-7qmvx3iy]{grid-template-columns:1fr 1fr;gap:1.5rem}.stagger[data-astro-cid-7qmvx3iy]{--stagger-height:5rem;padding-bottom:var(--stagger-height)}.stagger[data-astro-cid-7qmvx3iy]>:nth-child(2n){transform:translateY(var(--stagger-height))}}.sl-link-card[data-astro-cid-zaaezwya]{border:1px solid var(--sl-color-gray-5);box-shadow:var(--sl-shadow-sm);border-radius:.5rem;grid-template-columns:1fr auto;gap:.5rem;padding:1rem;display:grid;position:relative}a[data-astro-cid-zaaezwya]{line-height:var(--sl-line-height-headings);text-decoration:none}a[data-astro-cid-zaaezwya]:before{content:"";position:absolute;inset:0}.stack[data-astro-cid-zaaezwya]{flex-direction:column;gap:.5rem}.title[data-astro-cid-zaaezwya]{color:var(--sl-color-white);font-weight:600;font-size:var(--sl-text-lg)}.description[data-astro-cid-zaaezwya]{color:var(--sl-color-gray-3);line-height:1.5}.icon[data-astro-cid-zaaezwya]{color:var(--sl-color-gray-3)}.sl-link-card[data-astro-cid-zaaezwya]:hover{background:var(--sl-color-gray-7,var(--sl-color-gray-6));border-color:var(--sl-color-gray-2)}.sl-link-card[data-astro-cid-zaaezwya]:hover .icon[data-astro-cid-zaaezwya]{color:var(--sl-color-white)}}
+</style></head><body data-astro-cid-g5ptsecz><a class="sl-skip-link" href="#_top" data-astro-cid-qb7clj6f>コンテンツにスキップ</a><div class="page sl-flex" data-astro-cid-yntsjkba><header class="header" data-astro-cid-yntsjkba><div class="header" data-astro-cid-by6fddyj><div class="title-wrapper sl-flex" data-astro-cid-by6fddyj><a href="/study-code/" class="site-title sl-flex" data-astro-cid-6rvad3va><span translate="no" data-astro-cid-6rvad3va>ソフトウェア開発総合技術教科書</span></a></div><div class="sl-flex print:hidden" data-astro-cid-by6fddyj><site-search data-translations="{&quot;placeholder&quot;:&quot;検索&quot;}" data-astro-cid-b5kgnn7o="true"><button data-open-modal disabled aria-label="検索" aria-keyshortcuts="Control+K" data-astro-cid-b5kgnn7o><svg data-astro-cid-b5kgnn7o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="sl-hidden md:sl-block" aria-hidden="true" data-astro-cid-b5kgnn7o>検索</span><kbd class="sl-hidden md:sl-flex" style="display: none" data-astro-cid-b5kgnn7o><kbd data-astro-cid-b5kgnn7o>Ctrl</kbd><kbd data-astro-cid-b5kgnn7o>K</kbd></kbd></button><dialog style="padding: 0" aria-label="検索" data-astro-cid-b5kgnn7o><div class="dialog-frame sl-flex" data-astro-cid-b5kgnn7o><button data-close-modal class="sl-flex md:sl-hidden" data-astro-cid-b5kgnn7o>キャンセル</button><div class="search-container" data-astro-cid-b5kgnn7o><div id="starlight__search" data-astro-cid-b5kgnn7o></div></div></div></dialog></site-search><script>
+	(() => {
+		const openBtn = document.querySelector('button[data-open-modal]');
+		const shortcut = openBtn?.querySelector('kbd');
+		if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+		const platformKey = shortcut.querySelector('kbd');
+		if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+			platformKey.textContent = '⌘';
+			openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+		}
+		shortcut.style.display = '';
+	})();
+</script><script type="module" src="/study-code/_astro/Search.astro_astro_type_script_index_0_lang.BRnJt_9C.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group" data-astro-cid-by6fddyj><div class="sl-flex social-icons" data-astro-cid-by6fddyj><a href="https://github.com/itigopafhe/study-code" rel="me" class="sl-flex" data-astro-cid-n2mnl6yq><span class="sr-only" data-astro-cid-n2mnl6yq>GitHub</span><svg data-astro-cid-n2mnl6yq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>テーマの選択</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>ダーク</option><option value="light" data-astro-cid-2z5xp7gb>ライト</option><option value="auto" selected data-astro-cid-2z5xp7gb>自動</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
+		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
+		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
+	})();</script><script type="module">var e=`starlight-theme`,t=e=>e===`auto`||e===`dark`||e===`light`?e:`auto`,n=()=>t(typeof localStorage<`u`&&localStorage.getItem(e)),r=()=>matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`;function i(t){document.querySelectorAll(`starlight-theme-select select`).forEach(e=>{e.value=t}),document.documentElement.dataset.theme=t===`auto`?r():t,function(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}(t)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&i(`auto`)});var a=class extends HTMLElement{constructor(){super(),i(n()),this.querySelector(`select`)?.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&i(t(e.currentTarget.value))})}};customElements.define(`starlight-theme-select`,a);</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="ja" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="hero" data-astro-cid-2qjbuh7f><div class="sl-flex stack" data-astro-cid-2qjbuh7f><div class="sl-flex copy" data-astro-cid-2qjbuh7f><h1 id="_top" data-page-title data-astro-cid-2qjbuh7f>ソフトウェア開発総合技術教科書</h1><div class="tagline" data-astro-cid-2qjbuh7f>用語の暗記ではなく、仕組みと設計判断から学ぶ、執筆中の日本語教科書です。現在 1章公開中・全51章を計画中。</div></div><div class="sl-flex actions" data-astro-cid-2qjbuh7f><a class="sl-link-button not-content primary" href="/study-code/start/" data-astro-cid-2qjbuh7f="true" data-astro-cid-dcqstdaq>ここから読む<svg data-astro-cid-dcqstdaq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg></a><a class="sl-link-button not-content minimal" href="/study-code/lookup/" data-astro-cid-2qjbuh7f="true" data-astro-cid-dcqstdaq>困りごとから探す<svg data-astro-cid-dcqstdaq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-hkc32dio><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg></a></div></div></div><div class="sl-markdown-content"><div class="sl-heading-wrapper level-h2"><h2 id="3つの入口">3つの入口</h2><a class="sl-anchor-link" href="#3つの入口"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “3つの入口”</span></a></div>
+<div class="card-grid" data-astro-cid-7qmvx3iy><article class="card sl-flex" data-astro-cid-oag6qnet><p class="title sl-flex" data-astro-cid-oag6qnet><svg class="icon" data-astro-cid-oag6qnet="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.333em;" data-astro-cid-hkc32dio><path d="M21.17 2.06A13.1 13.1 0 0 0 19 1.87a12.94 12.94 0 0 0-7 2.05 12.94 12.94 0 0 0-7-2 13.1 13.1 0 0 0-2.17.19 1 1 0 0 0-.83 1v12a1 1 0 0 0 1.17 1 10.9 10.9 0 0 1 8.25 1.91l.12.07h.11a.91.91 0 0 0 .7 0h.11l.12-.07A10.899 10.899 0 0 1 20.83 16 1 1 0 0 0 22 15V3a1 1 0 0 0-.83-.94ZM11 15.35a12.87 12.87 0 0 0-6-1.48H4v-10c.333-.02.667-.02 1 0a10.86 10.86 0 0 1 6 1.8v9.68Zm9-1.44h-1a12.87 12.87 0 0 0-6 1.48V5.67a10.86 10.86 0 0 1 6-1.8c.333-.02.667-.02 1 0v10.04Zm1.17 4.15a13.098 13.098 0 0 0-2.17-.19 12.94 12.94 0 0 0-7 2.05 12.94 12.94 0 0 0-7-2.05c-.727.003-1.453.066-2.17.19A1 1 0 0 0 2 19.21a1 1 0 0 0 1.17.79 10.9 10.9 0 0 1 8.25 1.91 1 1 0 0 0 1.16 0A10.9 10.9 0 0 1 20.83 20a1 1 0 0 0 1.17-.79 1 1 0 0 0-.83-1.15Z"/></svg><span data-astro-cid-oag6qnet>読む</span></p><div class="body" data-astro-cid-oag6qnet><p>巻と章の順番に、基礎原理から積み上げて学びます。<a href="/study-code/learn/">巻の一覧へ</a></p></div></article><article class="card sl-flex" data-astro-cid-oag6qnet><p class="title sl-flex" data-astro-cid-oag6qnet><svg class="icon" data-astro-cid-oag6qnet="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.333em;" data-astro-cid-hkc32dio><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span data-astro-cid-oag6qnet>引く</span></p><div class="body" data-astro-cid-oag6qnet><p>正式用語を知らなくても、「文字化けする」「金額がずれる」のような困りごとから探せます。<a href="/study-code/lookup/">逆引きへ</a></p></div></article><article class="card sl-flex" data-astro-cid-oag6qnet><p class="title sl-flex" data-astro-cid-oag6qnet><svg class="icon" data-astro-cid-oag6qnet="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.333em;" data-astro-cid-hkc32dio><path fill-rule="evenodd" d="M1.44 8.855v-.001l3.527-3.516c.34-.344.802-.541 1.285-.548h6.649l.947-.947c3.07-3.07 6.207-3.072 7.62-2.868a1.821 1.821 0 0 1 1.557 1.557c.204 1.413.203 4.55-2.868 7.62l-.946.946v6.649a1.845 1.845 0 0 1-.549 1.286l-3.516 3.528a1.844 1.844 0 0 1-3.11-.944l-.858-4.275-4.52-4.52-2.31-.463-1.964-.394A1.847 1.847 0 0 1 .98 10.693a1.843 1.843 0 0 1 .46-1.838Zm5.379 2.017-3.873-.776L6.32 6.733h4.638l-4.14 4.14Zm8.403-5.655c2.459-2.46 4.856-2.463 5.89-2.33.134 1.035.13 3.432-2.329 5.891l-6.71 6.71-3.561-3.56 6.71-6.711Zm-1.318 15.837-.776-3.873 4.14-4.14v4.639l-3.364 3.374Z" clip-rule="evenodd"/><path d="M9.318 18.345a.972.972 0 0 0-1.86-.561c-.482 1.435-1.687 2.204-2.934 2.619a8.22 8.22 0 0 1-1.23.302c.062-.365.157-.79.303-1.229.415-1.247 1.184-2.452 2.62-2.935a.971.971 0 1 0-.62-1.842c-.12.04-.236.084-.35.13-2.02.828-3.012 2.588-3.493 4.033a10.383 10.383 0 0 0-.51 2.845l-.001.016v.063c0 .536.434.972.97.972H2.24a7.21 7.21 0 0 0 .878-.065c.527-.063 1.248-.19 2.02-.447 1.445-.48 3.205-1.472 4.033-3.494a5.828 5.828 0 0 0 .147-.407Z"/></svg><span data-astro-cid-oag6qnet>作る</span></p><div class="body" data-astro-cid-oag6qnet><p>実践題材を先に見て、必要な章へ戻りながら手を動かします。<a href="/study-code/projects/">実践題材へ</a></p></div></article></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="目的別ルート">目的別ルート</h2><a class="sl-anchor-link" href="#目的別ルート"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “目的別ルート”</span></a></div>
+<div class="card-grid" data-astro-cid-7qmvx3iy><div class="sl-link-card" data-astro-cid-zaaezwya><span class="sl-flex stack" data-astro-cid-zaaezwya><a href="/study-code/routes/web-first/" data-astro-cid-zaaezwya><span class="title" data-astro-cid-zaaezwya>A: 最初のWebサイトを公開する（7章）</span></a><span class="description" data-astro-cid-zaaezwya>開発環境とGit、HTML・CSS・JavaScriptの基礎から、静的サイトの公開まで。</span></span><svg class="icon rtl:flip" data-astro-cid-zaaezwya="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.333em;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg></div><div class="sl-link-card" data-astro-cid-zaaezwya><span class="sl-flex stack" data-astro-cid-zaaezwya><a href="/study-code/routes/web-app/" data-astro-cid-zaaezwya><span class="title" data-astro-cid-zaaezwya>B: DBと認証のあるWebアプリを作る（12章）</span></a><span class="description" data-astro-cid-zaaezwya>ネットワークとHTTP、API・DB・認証・セキュリティを統合してWebアプリを構築。</span></span><svg class="icon rtl:flip" data-astro-cid-zaaezwya="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.333em;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg></div><div class="sl-link-card" data-astro-cid-zaaezwya><span class="sl-flex stack" data-astro-cid-zaaezwya><a href="/study-code/routes/ai-review/" data-astro-cid-zaaezwya><span class="title" data-astro-cid-zaaezwya>C: AI生成コードをレビューする（6章）</span></a><span class="description" data-astro-cid-zaaezwya>AIの生成物をブラックボックスにせず、原理から検証・判断できるように。</span></span><svg class="icon rtl:flip" data-astro-cid-zaaezwya="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.333em;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg></div></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="いま読める章">いま読める章</h2><a class="sl-anchor-link" href="#いま読める章"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “いま読める章”</span></a></div>
+<div class="sl-link-card" data-astro-cid-zaaezwya><span class="sl-flex stack" data-astro-cid-zaaezwya><a href="/study-code/learn/vol01/ch01-computer-architecture/" data-astro-cid-zaaezwya><span class="title" data-astro-cid-zaaezwya>第1巻 第1章：コンピュータの仕組み（CPU・メモリ・ストレージ・データ表現）</span></a><span class="description" data-astro-cid-zaaezwya>文字化けや 0.1 + 0.2 の丸め誤差がなぜ起きるのかを、ビット列と記憶階層から説明します。</span></span><svg class="icon rtl:flip" data-astro-cid-zaaezwya="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.333em;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="全体マップ全7巻51章を計画中">全体マップ（全7巻・51章を計画中）</h2><a class="sl-anchor-link" href="#全体マップ全7巻51章を計画中"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “全体マップ（全7巻・51章を計画中）”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>巻</th>
+<th>内容</th>
+<th>公開状況</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第0巻</td>
+<td>全体ロードマップ・学習体系</td>
+<td>執筆予定</td>
+</tr>
+<tr>
+<td>第1巻</td>
+<td>コンピュータとOS・ネットワーク・プログラミング基礎</td>
+<td>1章公開中</td>
+</tr>
+<tr>
+<td>第2巻</td>
+<td>HTML・CSS・JavaScript・TypeScript・フロントエンド</td>
+<td>執筆予定</td>
+</tr>
+<tr>
+<td>第3巻</td>
+<td>バックエンド・API・データベース・認証・セキュリティ</td>
+<td>執筆予定</td>
+</tr>
+<tr>
+<td>第4巻</td>
+<td>開発環境・Git・設計・テスト・インフラ・CI/CD</td>
+<td>執筆予定</td>
+</tr>
+<tr>
+<td>第5巻</td>
+<td>スマートフォン／デスクトップアプリ</td>
+<td>執筆予定</td>
+</tr>
+<tr>
+<td>第6巻</td>
+<td>AI時代の開発と実践アプリケーション開発</td>
+<td>執筆予定</td>
+</tr>
+</tbody>
+</table>
+<div class="sl-heading-wrapper level-h2"><h2 id="逆引きの例">逆引きの例</h2><a class="sl-anchor-link" href="#逆引きの例"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “逆引きの例”</span></a></div>
 <ul>
-<li><strong>初学者</strong>：これからプログラミングやWeb・アプリ開発を学び始める学習者。断片的なチュートリアルではなく、全体像と基礎原理から着実に理解したい人。</li>
-<li><strong>実務移行層・ジュニア開発者</strong>：コードは書けるようになったが、ネットワーク・DB・認証・インフラ・設計原則などのつながりを体系的に整理したい人。</li>
-<li><strong>AI時代の開発者</strong>：CodexなどのAIコーディングエージェントを活用しつつ、生成されたコードや設計をブラックボックスにせず、自分の頭でレビュー・判断できるようになりたい人。</li>
+<li>日本語が<a href="/study-code/lookup/">文字化けする</a> → 文字コード・UTF-8</li>
+<li>金額計算が<a href="/study-code/lookup/">1円ずれる</a> → 浮動小数点・丸め誤差</li>
+<li>画面が<a href="/study-code/lookup/">左右に動く、右端が切れる</a> → 横はみ出し・overflow（執筆予定）</li>
 </ul>
-<h3 id="到達目標">到達目標</h3>
-<p>本教科書を通読・実践した読者が、以下の3つの状態に到達することを目標とします。</p>
-<ol>
-<li><strong>根本原理からの一貫理解</strong>：ソフトウェアがハードウェア・OS・ネットワーク・ランタイムの上でどのような仕組みで動き、どの技術がどう連携して公開・運用されるかを根本から説明できる。</li>
-<li><strong>マルチプラットフォームの設計判断</strong>：Web、スマートフォン（iOS/Android）、デスクトップの各プラットフォームの特性と制約を踏まえ、要件に応じた適切な技術選定とアーキテクチャ設計ができる。</li>
-<li><strong>AI生成物の検証・審美眼</strong>：AIコーディングエージェントが生成したコード、設計案、インフラ構成について、動作原理・セキュリティ・保守性・性能の観点から妥当性を評価し、問題点を特定・修正できる。</li>
-</ol>
-<h3 id="教育方針-4原則">教育方針（4原則）</h3>
-<ol>
-<li><strong>背景と原理の重視</strong>：用語の定義やAPIの使い方だけで終わらせず、その技術が生まれた歴史的背景、解決しようとしている課題、内部の動作原理を必ず説明する。</li>
-<li><strong>論理の飛躍を許さない</strong>：前提知識から結論・設計判断に至るまでの論理的なつながりを省略せず、必要な前提章への参照を明示する。</li>
-<li><strong>普遍的原理とバージョン依存仕様の分離</strong>：長年にわたり通用する基礎理論（計算機科学・プロトコル・設計原則）と、特定製品・フレームワークの操作方法やバージョン依存の仕様を明確に区別して記述する。</li>
-<li><strong>重要度に応じた解説の濃淡</strong>：すべての技術を均一な深さで扱わず、4段階の重要度（<code>必須</code> / <code>重要</code> / <code>発展</code> / <code>参考</code>）に応じて解説の粒度と演習の比重を調整する。</li>
-</ol>
-<hr />
-<h2 id="2.-確定した分冊構成-全7巻-全51章">2. 確定した分冊構成（全7巻・全51章）</h2>
-<p>知識の依存関係、学習負荷の段階的な上昇、および1巻あたりの適切な分量を考慮し、仮案を精査した結果、以下の<strong>全7巻（第0巻〜第6巻）構成</strong>を確定版とします。</p>
-<div class="table-wrap"><table><thead><tr><th>巻</th><th>タイトル</th><th>担当領域</th><th>章数</th><th>分冊の理由と位置づけ</th></tr></thead><tbody>
-<tr><td><strong>第0巻</strong></td><td>全体ロードマップ・学習体系・開発の全体像</td><td>開発の全体俯瞰、AI時代の学習法、プラットフォーム選定の基礎</td><td>3章</td><td>細部に入る前に「地図」を渡し、各巻で学ぶ技術が全体のどこに位置づくかを迷子にならずに把握させる導入巻。</td></tr>
-<tr><td><strong>第1巻</strong></td><td>コンピュータとOS・ネットワーク・プログラミング基礎</td><td>計算機構造、OS、ネットワーク、HTTP/TLS、プログラミング原理、データ構造とアルゴリズム、パラダイム、並行処理</td><td>8章</td><td>Web・モバイル・デスクトップ・AIのすべてに共通する「普遍的な土台」を1冊に集約。言語やFWに依存しない基礎体力を養う。</td></tr>
-<tr><td><strong>第2巻</strong></td><td>HTML・CSS・JavaScript・TypeScript・フロントエンド開発</td><td>ブラウザ描画、HTML/CSS、JS実行モデル、DOM/Web API、TypeScript、モダンフロントエンド、性能・アクセシビリティ</td><td>7章</td><td>ユーザーが直接触れるWebクライアント層に特化。ブラウザの動作原理から型安全なUIアーキテクチャまでを連続的に理解させる。</td></tr>
-<tr><td><strong>第3巻</strong></td><td>バックエンド開発・API・データベース・認証・認可・セキュリティ</td><td>サーバーサイド実行モデル、API設計、RDB/SQL、トランザクション/NoSQL、認証、認可、Webセキュリティ</td><td>7章</td><td>データの永続化・ビジネスロジック・安全性は不可分であるため1冊に統合。APIとDBを学んだ直後に認証・認可・セキュリティを繋げることで実践的な防御設計が身につく。</td></tr>
-<tr><td><strong>第4巻</strong></td><td>開発環境・Git・設計・テスト・インフラ・CI/CD</td><td>開発環境/CLI、Gitとチーム開発（既存資産統合）、開発工程、ソフトウェア設計、テスト、Linux/コンテナ、クラウド/インフラ、CI/CD</td><td>8章</td><td>「動くコードを書く」段階から「チームで安全に作り・テストし・本番へ届ける」実務エンジニアリング基盤を1冊に統合。Git分野を既存資産統合とすることで新規執筆量も他巻と均衡させた。</td></tr>
-<tr><td><strong>第5巻</strong></td><td>スマートフォンアプリ開発・デスクトップアプリ開発</td><td>モバイルOS制約、iOS/Androidネイティブ比較、クロスプラットフォーム（Flutter/RN/KMP）、ストア公開・運用、デスクトップ（Electron/Tauri）、配布・署名</td><td>6章</td><td>ブラウザ外で動作するクライアントアプリ群を集約。OS固有のライフサイクル・権限・配布審査・IPCなど、Webとの設計上の違いを対比的に学ぶ。</td></tr>
-<tr><td><strong>第6巻</strong></td><td>AI時代のソフトウェア開発と実践アプリケーション開発</td><td><strong>第1部</strong>：LLM原理、RAG、エージェント/MCP/A2A、AIコーディング活用とレビュー、AI安全性・評価（5章）&lt;br&gt;<strong>第2部</strong>：実践アプリ開発7題材（7章）</td><td>12章</td><td>第1〜5巻の総仕上げ。前半で現代必須となったAI活用・組込み技術を体系化し、後半の7題材で全巻の知識を横断的に統合する。</td></tr>
-</tbody></table></div>
-<h3 id="巻同士の関係">巻同士の関係</h3>
+<div class="sl-heading-wrapper level-h2"><h2 id="更新履歴最新">更新履歴（最新）</h2><a class="sl-anchor-link" href="#更新履歴最新"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “更新履歴（最新）”</span></a></div>
 <ul>
-<li><strong>縦の基礎積み上げ（第0巻 → 第1巻 → 第2巻・第3巻 → 第4巻）</strong>：第1巻の計算機・ネットワーク・プログラミング基礎を土台に、第2巻（フロントエンド）と第3巻（バックエンド・DB・セキュリティ）でWebシステムの全体を構成し、第4巻でチーム開発・設計・テスト・インフラ運用の実務基盤を固めます。</li>
-<li><strong>横のプラットフォーム展開（第2巻・第3巻・第4巻 → 第5巻）</strong>：Web開発で得たUI設計・API通信・認証・CI/CDの知識を前提に、第5巻でモバイル・デスクトップ固有の制約と実装方式へ拡張します。</li>
-<li><strong>AI時代の統合と実践（第1〜5巻 → 第6巻）</strong>：第6巻第1部は第1〜4巻（特にAPI・セキュリティ・テスト・設計）の知識を前提とし、第6巻第2部（7題材）は各難易度に応じて第1〜6巻前半の該当章を参照しながら手を動かす構成です。</li>
-</ul>
-<h3 id="既存-git技術教科書-の統合方針-第4巻-第2章">既存『Git技術教科書』の統合方針（第4巻 第2章）</h3>
-<p>第4巻の「Gitとチーム開発」領域については、手元に存在する既存のGit技術教科書（Markdown）を重複執筆せず、以下の<strong>ハブ章統合方式</strong>で組み込みます。</p>
-<ol>
-<li><strong>配置場所</strong>：既存Git技術教科書のMarkdown一式をリポジトリ内の <code>external/git-textbook/</code> に配置します（Gitサブモジュール、または単一リポジトリ内の独立サブディレクトリとして管理）。</li>
-<li><strong>ハブ章の役割（<code>vol04-engineering-ops/ch02-git-and-team-workflow.md</code>）</strong>：</li>
-</ol>
-<p>- 本教科書全体におけるバージョン管理とチーム開発の位置づけ（開発環境・コードレビュー・CI/CD・AI生成コードの差分検証との接続）を解説します。<br />- 基礎操作・ブランチ戦略・コンフリクト解消などの詳細解説は、<code>external/git-textbook/</code> 内の該当章へ相対リンクで誘導します。<br />- 既存Git教科書に不足している「本教科書固有の接続トピック」（例：AIコーディングエージェント利用時のコミット粒度と差分レビュー、GitHub Issueを使った学習メモ・訂正管理など）のみをハブ章側で補完します。</p>
-<ol>
-<li><strong>原本管理上の注意</strong>：既存Git教科書側のファイル構造や見出しを変更する場合は、<code>vol04-engineering-ops/ch02-git-and-team-workflow.md</code> 内の相対リンク切れ検証を必ず実施します。</li>
-</ol>
-<hr />
-<h2 id="3.-第6巻-実践編-7題材の設計表">3. 第6巻「実践編」7題材の設計表</h2>
-<p>第6巻第2部（<code>V6-C06</code>〜<code>V6-C12</code>）では、単なるハンズオン手順書ではなく「要件整理 → 技術選定の根拠 → アーキテクチャ設計 → 実装の勘所 → テスト・セキュリティ・公開チェック」の観点で7つの題材を扱います。</p>
-<div class="table-wrap"><table><thead><tr><th>章番号</th><th>題材名</th><th>前提知識（必須レベル）</th><th>学ぶ目的・到達点</th><th>想定技術（例・普遍原理を優先）</th><th>関連する章</th></tr></thead><tbody>
-<tr><td><strong>V6-C06</strong></td><td><strong>題材1：基本Webサイト</strong></td><td>HTML/CSS基礎、ブラウザの仕組み、Git基本操作</td><td>セマンティックな文書構造、レスポンシブレイアウト、アクセシビリティ、静的ホスティングによる公開までの最小サイクルを完走する。</td><td>HTML5, CSS（Flexbox/Grid）, 最小限のVanilla JS, GitHub Pages / 静的ホスティング</td><td>V1-C03, V1-C04, V2-C01, V2-C02, V2-C04, V2-C07, V4-C01, V4-C02</td></tr>
-<tr><td><strong>V6-C07</strong></td><td><strong>題材2：DB利用Webアプリ</strong></td><td>Web基礎、プログラミング基礎、SQL/RDB基礎、HTTPの基礎</td><td>クライアント・サーバー・DBの3層構造を設計し、ERモデリング、CRUD API、バリデーション、トランザクション整合性を実装・検証できる。</td><td>TypeScript, Node.js（標準APIまたは軽量FW）, PostgreSQL または SQLite, ORM/クエリビルダー</td><td>V1-C05, V2-C03, V2-C05, V2-C06, V3-C01, V3-C02, V3-C03, V3-C04, V4-C05</td></tr>
-<tr><td><strong>V6-C08</strong></td><td><strong>題材3：認証付きWebアプリ</strong></td><td>題材2の内容、認証・認可の仕組み、Webセキュリティ基礎</td><td>パスワードハッシュ化、セッション/トークン管理、RBACによる認可制御、CSRF/XSS/SQLi対策を組み込んだ安全なWebアプリを構築できる。</td><td>TypeScript, フルスタックWeb構成（またはSPA+API）, RDB, セッション管理/OAuth 2.1(PKCE)・Passkeys</td><td>V3-C05, V3-C06, V3-C07, V4-C04, V4-C05, V4-C08</td></tr>
-<tr><td><strong>V6-C09</strong></td><td><strong>題材4：外部API利用アプリ</strong></td><td>HTTP/非同期処理、API設計、キャッシュ・エラー処理の基礎</td><td>外部サービスの不安定さ（遅延・障害・レート制限・仕様変更）を前提に、タイムアウト・リトライ・キャッシュ・シークレット管理を設計できる。</td><td>TypeScript, サーバーサイドプロキシ（BFF）, キャッシュ（メモリ/KV）, OpenAPI型生成, CI自動テスト</td><td>V1-C04, V1-C08, V2-C03, V3-C01, V3-C02, V3-C04, V4-C06, V4-C07</td></tr>
-<tr><td><strong>V6-C10</strong></td><td><strong>題材5：スマートフォンアプリ</strong></td><td>フロントエンド/状態管理、API通信、モバイルOS制約の理解</td><td>モバイル特有のライフサイクル・権限管理・オフライン永続化・ネイティブ機能（カメラ/通知等）連携を踏まえたアプリ設計とビルド手順を習得する。</td><td>Flutter または React Native（TypeScript）, ローカルDB（SQLite等）, REST API連携</td><td>V2-C06, V3-C02, V3-C05, V5-C01, V5-C02, V5-C03, V5-C04</td></tr>
-<tr><td><strong>V6-C11</strong></td><td><strong>題材6：デスクトップアプリ</strong></td><td>OS基礎（プロセス/ファイルシステム）、フロントエンド基礎</td><td>ローカルファイルシステムへの安全なアクセス、フロントエンドとネイティブ側のIPC（プロセス間通信）、最小権限設計とパッケージングを理解する。</td><td>Tauri（Web UI + Rust）または Electron（TypeScript）, ローカルストレージ/FS API</td><td>V1-C02, V2-C05, V4-C01, V4-C08, V5-C05, V5-C06</td></tr>
-<tr><td><strong>V6-C12</strong></td><td><strong>題材7：AI搭載アプリ</strong></td><td>Webアプリ開発全般、API設計、認証・セキュリティ、LLM/RAG/MCPの基礎</td><td>LLM APIのストリーミング応答・構造化出力、RAGによる根拠付き回答、MCPツール連携、プロンプトインジェクション対策、自動評価（Evals）を統合実装する。</td><td>TypeScript / Python, LLM API, ベクトル検索（pgvector等）, MCP（最新仕様準拠）, 評価ハーネス</td><td>V3-C02, V3-C07, V4-C05, V6-C01, V6-C02, V6-C03, V6-C04, V6-C05</td></tr>
-</tbody></table></div>
-<p>※題材ごとの具体的なフレームワーク・ライブラリおよびバージョンは、執筆直前の事前調査で最新安定版を確認したうえで確定し、本文では「なぜこの技術を選んだか」「他技術へ置き換える場合の境界」を明記します。</p>
-<hr />
-<h2 id="4.-リポジトリのディレクトリ構成">4. リポジトリのディレクトリ構成</h2>
-<p>本プロジェクトは GitHub リポジトリを唯一の原本（Single Source of Truth）とし、以下のディレクトリ構成で管理します。</p>
-<pre><code class="language-text">study-code/
-├── README.md                          # 本ファイル（プロジェクト全体設計・運用ガイド）
-├── curriculum-and-roadmap.md          # 全巻・全章の詳細目次、メタデータ、ロードマップ、依存関係図
-├── guidelines.md                      # 執筆フォーマット、調査・出典、Mermaid、HTML/PDF変換、品質チェック
-├── PROGRESS.md                        # 全51章の進捗管理、執筆フェーズ計画、通しテストチェックリスト
-│
-├── vol00-overview/                    # 第0巻：全体ロードマップ・学習体系・開発の全体像（3章）
-│   ├── ch01-how-software-works.md
-│   ├── ch02-learning-strategy-and-ai.md
-│   └── ch03-platform-landscape.md
-├── vol01-fundamentals/                # 第1巻：コンピュータとOS・ネットワーク・プログラミング基礎（8章）
-│   ├── ch01-computer-architecture.md
-│   └── ... (ch02〜ch08)
-├── vol02-frontend/                    # 第2巻：HTML・CSS・JS・TS・フロントエンド開発（7章）
-│   └── ... (ch01〜ch07)
-├── vol03-backend-security/            # 第3巻：バックエンド・API・DB・認証・認可・セキュリティ（7章）
-│   └── ... (ch01〜ch07)
-├── vol04-engineering-ops/             # 第4巻：開発環境・Git・設計・テスト・インフラ・CI/CD（8章）
-│   ├── ch01-dev-environment-cli.md
-│   ├── ch02-git-and-team-workflow.md  # 既存Git技術教科書との統合ハブ章
-│   └── ... (ch03〜ch08)
-├── vol05-mobile-desktop/              # 第5巻：スマホアプリ開発・デスクトップアプリ開発（6章）
-│   └── ... (ch01〜ch06)
-├── vol06-ai-and-practice/             # 第6巻：AI時代のソフトウェア開発と実践7題材（12章）
-│   ├── ch01-llm-mechanics.md
-│   └── ... (ch02〜ch12)
-│
-├── external/
-│   └── git-textbook/                  # 既存『Git技術教科書』Markdown一式（サブモジュールまたは統合配置）
-│
-├── assets/                            # 共通画像・図版（Mermaidで表現困難な図表のみ配置）
-│   └── images/
-│
-├── build/                             # HTML出力・閲覧用テンプレートおよび変換スクリプト
-│   ├── template.html                  # Mermaid.js CDN読み込み・印刷用CSSを含むHTMLテンプレート
-│   ├── print.css                      # ブラウザPDF印刷・タブレット書き込み向け余白・改ページ制御CSS
-│   └── build-html.mjs                 # Markdown → HTML 変換スクリプト（GitHub Pages出力用）
-│
-└── dist/                              # 生成されたHTML出力先（.gitignore対象、GitHub ActionsでPagesへ公開）</code></pre>
-<hr />
-<h2 id="5.-vs-code-githubを使った学習およびビルド-追記-訂正の進め方">5. VS Code・GitHubを使った学習およびビルド・追記・訂正の進め方</h2>
-<h3 id="原本管理と配布の基本フロー">原本管理と配布の基本フロー</h3>
-<ol>
-<li><strong>原本（Single Source of Truth）</strong>：すべての編集はローカルの VS Code で Markdown ファイルに対して行い、GitHub リポジトリへコミット・プッシュします。</li>
-<li><strong>HTML出力（PC・スマホ閲覧用）</strong>：Markdown から <code>build/build-html.mjs</code>（または静的サイトジェネレータ）で HTML を生成し、Mermaid.js を CDN から読み込む構成で GitHub Pages 等に公開します。スマホ・PCのブラウザでいつでも最新版の図解付きテキストを閲覧できます。</li>
-<li><strong>PDF出力（タブレット書き込み・印刷用）</strong>：AI環境での自動PDF変換は Mermaid 図解の描画崩れや日本語フォント欠落の原因となるため採用しません。代わりに以下のいずれかを使用します。</li>
-</ol>
-<p>- <strong>推奨（ブラウザ印刷）</strong>：生成した HTML 版を Chrome / Edge / Safari で開き、<code>print.css</code> が適用された状態で「PDFに保存」を実行する。<br />- <strong>代替（VS Code拡張）</strong>：ローカルの VS Code で <code>Markdown Preview Enhanced</code> 等の拡張機能を用い、Mermaid 描画を確認したうえでブラウザ経由またはローカル出力で PDF 化する。</p>
-<ol>
-<li><strong>Google Drive 併用</strong>：生成した Markdown 一式の受け渡しや、タブレット取り込み用の確定版 HTML・PDF を共有・保管する必要がある場合は、Google Drive の指定フォルダへエクスポート・同期します（ただし、編集は必ず GitHub 側の原本に対して行い、Drive 側を直接編集しないこと）。</li>
-</ol>
-<h3 id="学習中の疑問記録と追記-訂正ワークフロー">学習中の疑問記録と追記・訂正ワークフロー</h3>
-<p>学習を進めていく中で生じた疑問・誤記の発見・最新仕様への追従は、以下の手順で処理します。</p>
-<ol>
-<li><strong>記録（スマホ・タブレット学習中）</strong>：</li>
-</ol>
-<p>- 疑問点や誤植を見つけたら、その場で本文を無理に編集せず、GitHub Issue に起票します（ラベル例：<code>question</code>、<code>errata</code>、<code>spec-update</code>）。<br />- Issue には「対象章ID（例：<code>V1-C01</code>）」「該当見出し」「疑問・指摘内容」の3点をメモします。</p>
-<ol>
-<li><strong>検証と反映（PC・VS Code作業時）</strong>：</li>
-</ol>
-<p>- PC で一次情報（公式仕様書・公式ドキュメント）を確認したうえで原本 Markdown を修正します。<br />- <strong>誤記・事実誤認</strong>：本文を直接訂正し、必要なら改訂履歴またはコミットメッセージに根拠を残します。<br />- <strong>学習中の疑問・深掘り補足</strong>：本文の論理展開や難易度が混濁しないよう、各章の末尾に設けた <strong><code>## 補足・Q&amp;A</code></strong> エリアに Q&amp;A 形式で追記します（詳細は <code>guidelines.md</code> を参照）。</p>
-<ol>
-<li><strong>再ビルドと進捗更新</strong>：</li>
-</ol>
-<p>- 修正をコミット・プッシュして HTML 版（GitHub Pages）を更新し、大きな改訂があった章は必要に応じて PDF を再出力してタブレット側を差し替えます。<br />- 該当の GitHub Issue をクローズします。</p>
-<hr />
-<h2 id="6.-設計書一覧-第0工程-成果物">6. 設計書一覧（第0工程 成果物）</h2>
-<p>本リポジトリの設計基盤は以下の4ファイルで構成されます。執筆・レビュー・改訂の際は、常にこれらを基準としてください。</p>
-<ul>
-<li><code>README.md</code>（本ファイル）：目的、分冊構成、実践7題材設計、リポジトリ構成、学習・運用フロー</li>
-<li><code>curriculum-and-roadmap.md</code>：全7巻・全51章の詳細目次、各章メタデータ、学習ロードマップ、Mermaid依存関係図</li>
-<li><code>guidelines.md</code>：10項目共通執筆フォーマット、追記・訂正ルール、公式仕様書一覧、2026年12月時点の事前調査必須領域、命名・Mermaid・HTML/PDF規約、品質チェックリスト</li>
-<li><code>PROGRESS.md</code>：全51章の進捗管理テーブル、小分け執筆フェーズ計画、最小単位の通しテスト（<code>V1-C01</code>）検証チェックリスト</li>
-</ul>
-  </main>
-
-  <footer class="site-footer">
-    <span>Single Source of Truth: GitHub (itigopafhe/study-code) — Markdown → HTML (Mermaid CDN)</span>
-  </footer>
-
-  <script type="module">
-    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
-    mermaid.initialize({
-      startOnLoad: true,
-      theme: "neutral",
-      securityLevel: "strict",
-      flowchart: {
-        useMaxWidth: true,
-        htmlLabels: true
-      }
-    });
-  </script>
-</body>
-</html>
+<li>2026-12-30: 公開サイトの構成を刷新し、第1巻 第1章を公開。<a href="/study-code/changelog/">更新履歴</a> ／ <a href="/study-code/about/">この教科書について</a></li>
+</ul></div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k><a href="https://github.com/itigopafhe/study-code/edit/main/src/content/docs/index.mdx" class="sl-flex print:hidden" data-astro-cid-qlekgd3o><svg data-astro-cid-qlekgd3o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.2em;" data-astro-cid-hkc32dio><path d="M22 7.24a1 1 0 0 0-.29-.71l-4.24-4.24a1 1 0 0 0-1.1-.22 1 1 0 0 0-.32.22l-2.83 2.83L2.29 16.05a1 1 0 0 0-.29.71V21a1 1 0 0 0 1 1h4.24a1 1 0 0 0 .76-.29l10.87-10.93L21.71 8c.1-.1.17-.2.22-.33a1 1 0 0 0 0-.24v-.14l.07-.05ZM6.83 20H4v-2.83l9.93-9.93 2.83 2.83L6.83 20ZM18.17 8.66l-2.83-2.83 1.42-1.41 2.82 2.82-1.41 1.42Z"/></svg>ページを編集</a></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3></div></footer></div></div></main></div></div></div></div></body></html>
