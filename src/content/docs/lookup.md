@@ -7,12 +7,12 @@ description: 正式用語を知らなくても、症状ややりたいこと・�
 
 | 困りごと・やりたいこと | 正式用語 | 行き先 |
 | --- | --- | --- |
-| 日本語が文字化けする | 文字コード、UTF-8、エンコーディング | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/) |
-| 金額計算が1円ずれる、0.1 + 0.2 が 0.3 にならない | 浮動小数点、丸め誤差、Decimal | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/) |
-| 「10文字」と「10バイト」で混乱する、絵文字で文字数がずれる | バイト長、コードポイント、書記素クラスタ | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/) |
-| データの並び方で処理が極端に遅くなる | キャッシュ、記憶階層、局所性 | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/) |
-| 負の数がどう表されるか分からない、整数が上限で巻き戻る | 2の補数、オーバーフロー | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/) |
-| メモリ不足で急に遅くなる | 記憶階層、スワップ、キャッシュ | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/) |
+| 日本語が文字化けする | 文字コード、UTF-8、エンコーディング | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#4-ステップ3文字コードとutf-8--あが3バイトになる理由) |
+| 金額計算が1円ずれる、0.1 + 0.2 が 0.3 にならない | 浮動小数点、丸め誤差、Decimal | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#6-ステップ5浮動小数点--01--02-が-03-にならない理由) |
+| 「10文字」と「10バイト」で混乱する、絵文字で文字数がずれる | バイト長、コードポイント、書記素クラスタ | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#4-ステップ3文字コードとutf-8--あが3バイトになる理由) |
+| データの並び方で処理が極端に遅くなる | キャッシュ、記憶階層、局所性 | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#5-ステップ4記憶階層とキャッシュ--並び方で速さが変わる理由) |
+| 負の数がどう表されるか分からない、整数が上限で巻き戻る | 2の補数、オーバーフロー | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#3-ステップ2整数と2の補数--引き算を足し算で済ませる) |
+| メモリ不足で急に遅くなる | 記憶階層、スワップ、キャッシュ | [V1-C01 コンピュータの仕組み](/study-code/learn/vol01/ch01-computer-architecture/#5-ステップ4記憶階層とキャッシュ--並び方で速さが変わる理由) |
 | 画面が左右に動く、右端が切れる | 横はみ出し、minmax(0, 1fr)、overflow | V2-C02 CSSの仕組みとレイアウト設計（執筆予定） |
 | ログイン状態を保ちたい | セッション、Cookie、トークン | V3-C05 認証の仕組み（執筆予定） |
 | ブラウザからAPIを呼ぶとエラーになる | CORS、同一オリジンポリシー | V3-C06 認可とアクセス制御（執筆予定） |
